@@ -1,0 +1,11 @@
+server:
+  port: 8004
+
+spring:
+  application:
+    name: secondhand-trading
+
+logging:
+  level:
+    com.secondhand: DEBUG
+    org.springframework: INFO
